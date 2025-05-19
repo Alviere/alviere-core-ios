@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AlCore",
-            url: "https://github.com/Alviere/alviere-core-ios/releases/download/0.9.27/AlCore.xcframework.zip",
-            checksum: "4124d5d93aa711ede2fd862a52a6306e276ada0d30f183093b32c20ef9e142d1"
+            url: "https://github.com/Alviere/alviere-core-ios/releases/download/0.9.28/AlCore.xcframework.zip",
+            checksum: "5178a90e524709a25de53179df8e1921d69501f47c8b60a3848f893125e1b43e"
         )
     ]
 )
